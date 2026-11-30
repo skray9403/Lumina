@@ -7,7 +7,7 @@ detektCompose = "0.4.28"
 activityCompose = "1.13.0"
 composeBom = "2026.11.01"
 material3Expressive = "1.5.0"
-navigation = "2.9.0"
+navigation = "2.10.2"
 #AndroidX
 androidx-lifecycle = "2.10.0"
 androidx-documentfile = "1.1.0"
