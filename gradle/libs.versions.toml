@@ -14,7 +14,7 @@ androidx-documentfile = "1.1.0"
 #exif
 exif = "1.4.2"
 #Gradle
-gradlePlugins-agp = "9.2.1"
+gradlePlugins-agp = "9.5.3"
 #Media3
 media3 = "1.11.1"
 #Test
