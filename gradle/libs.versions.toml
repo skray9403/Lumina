@@ -3,7 +3,7 @@
 kotlin = "2.4.21"
 #Detekt
 detekt = "1.23.8"
-detektCompose = "0.4.28"
+detektCompose = "0.6.10"
 activityCompose = "1.13.0"
 composeBom = "2026.11.01"
 material3Expressive = "1.5.0"
